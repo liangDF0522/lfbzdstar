@@ -1,0 +1,25 @@
+# --- Python 专属忽略 ---
+# 字节码缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境文件夹 (非常关键，千万别传上去)
+.venv/
+venv/
+env/
+
+# 打包/分发文件
+build/
+dist/
+*.egg-info/
+
+# --- PyCharm 专属忽略 ---
+# 编辑器的配置文件夹
+.idea/
+
+# --- 系统文件忽略 ---
+# Mac 系统文件
+.DS_Store
+# Windows 系统文件
+Thumbs.db
